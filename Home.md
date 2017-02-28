@@ -5,7 +5,7 @@ Please  help me the feedback and improvement points.</BR></BR>
 
 Used MVP and Unit Testing Espresso, Mock Webserver and Activity Instrumentation Tests , Android Databinding and MVVM pattern ,RxJava + RxAndroid + Retrofit 2 + OkHttp 3 + Dagger2 + ButterKnife+ Glide</BR></BR>
 
-
+![](https://github.com/anil-gudigar/ContactsApp/blob/master/ezgif-1-21aebd8d26.gif)
 ![](https://github.com/anil-gudigar/ContactsApp/blob/master/screen1.png)
 ![](https://github.com/anil-gudigar/ContactsApp/blob/master/screen2.png)
 ![](https://github.com/anil-gudigar/ContactsApp/blob/master/screen3.png)
